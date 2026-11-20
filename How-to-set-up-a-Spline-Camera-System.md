@@ -1,4 +1,4 @@
-# Setting up a camera
+# Setting up a Spline Camera
 
 ### Step 1
 Drag and place a BP_Camera_Trigger_Space into your level.
