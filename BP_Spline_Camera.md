@@ -1,3 +1,7 @@
+## Preview
+* **Preview Camera Movement**: Enables camera preview in editor
+* **Preview Percentage**: Previews where the spline camera will be at a specific percentage [Requires Preview Camera Movement to be enabled]
+
 ## Properties
 * **Look At Subject**: The camera will face towards the player character.
 * **Camera Rotation Offset:** The offset of the camera's rotation, by default (without Look At Subject enabled) the camera faces in the direction of movement.
